@@ -1,5 +1,7 @@
 # FileBrowser Quantum for Android
 
+![AI Generated](https://img.shields.io/badge/AI-generated-orange)
+
 An Android app for self-hosted [FileBrowser Quantum](https://github.com/gtsteffaniak/filebrowser)
 servers. Browse, upload, download and share your files from your phone.
 
